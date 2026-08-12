@@ -1,0 +1,53 @@
+{
+  "name": "html-ink-wrap",
+  "version": "0.1.0",
+  "description": "给任意 HTML 加上可离线书写、课堂强调、批注保存与带批注导出的透明教学层。",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/siliviasilivia85-lang/html-ink-wrap.git"
+  },
+  "homepage": "https://github.com/siliviasilivia85-lang/html-ink-wrap#readme",
+  "bugs": {
+    "url": "https://github.com/siliviasilivia85-lang/html-ink-wrap/issues"
+  },
+  "keywords": [
+    "html",
+    "annotation",
+    "education",
+    "offline",
+    "whiteboard"
+  ],
+  "bin": {
+    "html-ink-wrap": "./bin/html-ink-wrap.mjs",
+    "html-ink-tool": "./bin/html-ink-tool.mjs"
+  },
+  "exports": {
+    ".": "./src/wrap-html.mjs",
+    "./tool-page": "./src/tool-page.mjs"
+  },
+  "scripts": {
+    "build": "node ./scripts/build-assets.mjs",
+    "test": "node --test ./test/wrap-html.test.mjs",
+    "test:chromium": "node --test ./test/browser.test.mjs",
+    "verify": "npm run build && npm test && npm run test:chromium"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "examples",
+    "scripts",
+    "src",
+    "test",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "^1.61.1"
+  }
+}
