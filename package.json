@@ -1,7 +1,7 @@
 {
   "name": "html-ink-wrap",
   "version": "0.1.0",
-  "description": "给任意 HTML 加上可离线书写、课堂强调、批注保存与带批注导出的透明教学层。",
+  "description": "把现成 HTML 变成可手写、可保存批注、可继续编辑的课堂文件；全程本地处理。",
   "type": "module",
   "license": "MIT",
   "repository": {
