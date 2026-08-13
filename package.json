@@ -1,7 +1,7 @@
 {
   "name": "html-ink-wrap",
   "version": "0.1.0",
-  "description": "把现成 HTML 变成可手写、可保存批注、可继续编辑的课堂文件；全程本地处理。",
+  "description": "让普通 HTML 像 PDF 一样可手写批注：拖入文件，生成可圈画、可保存并继续编辑的新 HTML；全程本地处理。",
   "type": "module",
   "license": "MIT",
   "repository": {
