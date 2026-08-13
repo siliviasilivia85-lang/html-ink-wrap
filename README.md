@@ -14,6 +14,18 @@
 
 原文件不会被覆盖。整个处理只在当前浏览器中完成，工具页不会运行或上传拖入的课件。
 
+### 部署到小红书小工具
+
+小红书部署要求 ZIP 根目录直接存在 `index.html`。请上传专用的 [html-ink-wrap-xiaohongshu-v0.1.0.zip](./release-assets/html-ink-wrap-xiaohongshu-v0.1.0.zip)，不要上传用于微信、网盘分享的“朋友分享包”。
+
+部署包内只有一个文件：
+
+```text
+index.html
+```
+
+如果部署页需要图标，使用方形 PNG：[html-ink-wrap-avatar.png](./release-assets/html-ink-wrap-avatar.png)。
+
 如果你是从源码使用，可以自己生成工具页和示例：
 
 ```bash
